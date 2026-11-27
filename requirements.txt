@@ -1,0 +1,8 @@
+py7zr>=1.1
+Pillow>=10.0
+# 可选: 解 RAR 用(任选其一)
+# rarfile>=4.0        # 需要系统里有 unrar/bsdtar 后端
+# 或直接安装 7-Zip: https://www.7-zip.org/ (程序会自动调用 7z.exe)
+# 可选: 解 .zst 用
+# zstandard>=0.22
+# 注意: 批量压缩整理需要本机安装 WinRAR(调用 Rar.exe), 这个不是 pip 依赖。

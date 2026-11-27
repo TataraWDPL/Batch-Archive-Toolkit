@@ -1,0 +1,8 @@
+# 统一换行, 避免 Windows 批处理被 LF 化后 cmd 解析错位
+*.bat  text eol=crlf
+*.cmd  text eol=crlf
+*.py   text eol=lf
+*.pyw  text eol=lf
+*.md   text eol=lf
+*.txt  text eol=lf
+*.json text eol=lf

@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 运行数据：两个工具各自的工作区、检索索引、打包产物
+工作区/
+
+# 维护与发布材料（本地保留，不入库）
+工程文件/
+
+# 压缩包产物
+*.zip
+
+# 本地配置（配置本体存在用户 AppData 下，这里防误提交）
+工具设置.json
+*_settings.json
+
+# 系统杂物
+Thumbs.db
+desktop.ini
+.DS_Store
